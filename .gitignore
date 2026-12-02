@@ -11,3 +11,8 @@ __pycache__/
 # macos
 *.DS_Store
 #data/
+# Inference CUDA build artifacts
+csrc/*.so
+csrc/*.o
+*.so
+.pytest_cache/
